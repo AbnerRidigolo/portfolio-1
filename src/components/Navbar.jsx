@@ -69,11 +69,13 @@ export default function Navbar() {
 
         {/* Desktop CTA */}
         <a
-          href="mailto:ridigoloabner@gmail.com"
+          href="https://wa.me/5511948922212"
+          target="_blank"
+          rel="noopener noreferrer"
           className="hidden md:inline-flex items-center gap-2 text-[11px] tracking-[0.1em] uppercase text-white/40 hover:text-white transition-colors duration-200"
         >
           <span className="w-1.5 h-1.5 rounded-full bg-white/30" />
-          ridigoloabner@gmail.com
+          Contato
         </a>
 
         {/* Mobile hamburger */}
@@ -107,7 +109,9 @@ export default function Navbar() {
             </span>
           ))}
           <a
-            href="mailto:ridigoloabner@gmail.com"
+            href="https://wa.me/5511948922212"
+            target="_blank"
+            rel="noopener noreferrer"
             onClick={() => setMenuOpen(false)}
             className="text-4xl font-medium tracking-[-0.02em] text-white hover:text-white/50 transition-colors duration-200"
           >

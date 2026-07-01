@@ -10,9 +10,9 @@ const navLinks = [
 ]
 
 const social = [
-  { label: 'LinkedIn', href: '#' },
-  { label: 'GitHub', href: '#' },
-  { label: 'Twitter', href: '#' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/abner-ridigolo/' },
+  { label: 'GitHub', href: 'https://github.com/AbnerRidigolo' },
+  { label: 'WhatsApp', href: 'https://wa.me/5511948922212' },
 ]
 
 export default function Footer() {
@@ -30,7 +30,9 @@ export default function Footer() {
 
         <a
           data-reveal
-          href="mailto:ridigoloabner@gmail.com"
+          href="https://wa.me/5511948922212"
+          target="_blank"
+          rel="noopener noreferrer"
           className="inline-flex items-center gap-2.5 text-[11px] tracking-[0.1em] uppercase bg-white text-black px-6 py-3.5 font-medium hover:bg-white/85 active:scale-[0.98] transition-all duration-300 group mb-16 md:mb-24"
         >
           Vamos conversar
