@@ -135,8 +135,8 @@ export default function Feature() {
           </span>
 
           <h2 data-feat className="text-[clamp(2rem,4vw,3.4rem)] tracking-[-0.025em] leading-[1.1]">
-            <span className="font-medium">Arquitetura de Dados</span><br />
-            <span className="font-medium">de </span><span className="font-bold text-white">Alta Performance.</span>
+            <span className="font-medium">Engenharia de Dados</span><br />
+            <span className="font-medium">e </span><span className="font-bold text-white">IA em Produção.</span>
           </h2>
 
           <p data-feat className="text-[14.5px] leading-[1.85] text-white/45 font-light max-w-[440px]">

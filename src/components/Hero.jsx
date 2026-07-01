@@ -57,13 +57,13 @@ export default function Hero() {
       {/* Content */}
       <div className="relative z-10 px-5 md:px-10 lg:px-14 pb-16 md:pb-24 max-w-[1400px]">
         <p className="hero-label text-[11px] tracking-[0.16em] uppercase text-white/30 mb-6 md:mb-8">
-          Engenheiro de IA &amp; Cientista de Dados
+          Engenheiro de Dados &amp; IA
         </p>
 
         <h1 className="hero-title text-[clamp(2.2rem,6vw,5.5rem)] font-medium leading-[1.08] tracking-[-0.03em] text-white mb-8 md:mb-12 max-w-[920px]">
-          Inteligência que gera resultado —{' '}
+          Engenharia de Dados e IA que gera resultado —{' '}
           <span className="text-white/35">
-            arquitetando ecossistemas de dados e soluções de IA para a empresa moderna.
+            pipelines robustos, modelos em produção e decisões baseadas em dados reais.
           </span>
         </h1>
 
