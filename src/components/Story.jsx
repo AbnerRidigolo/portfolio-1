@@ -5,19 +5,6 @@ import { useParallax } from '../hooks/useParallax'
 
 gsap.registerPlugin(ScrollTrigger)
 
-const milestones = [
-  { year: '2018', label: 'Primeiro script Python', desc: 'Uma análise de dados que economizou 40h/mês num estágio.' },
-  { year: '2020', label: 'Primeiro modelo em produção', desc: 'ML de previsão de demanda rodando em e-commerce real.' },
-  { year: '2022', label: 'Consultoria B2B', desc: 'Primeiros clientes enterprise. Pipeline de dados que processava 200M eventos/dia.' },
-  { year: '2024', label: 'IA Generativa', desc: 'Primeiros projetos com LLMs e RAG para automação de processos críticos.' },
-]
-
-const stats = [
-  { value: '6+',   label: 'Anos de experiência' },
-  { value: '30+',  label: 'Projetos entregues' },
-  { value: '500M', label: 'Eventos/dia em produção' },
-  { value: '12',   label: 'Clientes enterprise' },
-]
 
 function PhotoPlaceholder() {
   return (
@@ -48,13 +35,10 @@ function PhotoPlaceholder() {
 export default function Story() {
   const sectionRef = useRef(null)
   const textRef   = useRef(null)
-  const statsRef  = useRef(null)
-  const timelineRef = useRef(null)
   const parallaxRef = useParallax(25, 1)
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      // Text reveal
       gsap.set('[data-story-reveal]', { opacity: 0, y: 22 })
       ScrollTrigger.create({
         trigger: textRef.current,
@@ -64,32 +48,6 @@ export default function Story() {
           gsap.to('[data-story-reveal]', {
             opacity: 1, y: 0,
             duration: 0.7, ease: 'power3.out', stagger: 0.1,
-          }),
-      })
-
-      // Stats counter feel
-      gsap.set(statsRef.current?.children ?? [], { opacity: 0, y: 18 })
-      ScrollTrigger.create({
-        trigger: statsRef.current,
-        start: 'top 88%',
-        once: true,
-        onEnter: () =>
-          gsap.to(statsRef.current.children, {
-            opacity: 1, y: 0,
-            duration: 0.6, ease: 'power3.out', stagger: 0.07,
-          }),
-      })
-
-      // Timeline
-      gsap.set(timelineRef.current?.children ?? [], { opacity: 0, x: -16 })
-      ScrollTrigger.create({
-        trigger: timelineRef.current,
-        start: 'top 88%',
-        once: true,
-        onEnter: () =>
-          gsap.to(timelineRef.current.children, {
-            opacity: 1, x: 0,
-            duration: 0.6, ease: 'power3.out', stagger: 0.09,
           }),
       })
     }, sectionRef)
@@ -137,7 +95,9 @@ export default function Story() {
 
             <a
               data-story-reveal
-              href="mailto:ridigoloabner@gmail.com"
+              href="https://wa.me/5511948922212"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2.5 w-fit mt-2 text-[11px] tracking-[0.1em] uppercase border border-white/18 text-white px-5 py-3 hover:bg-white hover:text-black transition-all duration-300 group"
             >
               Vamos conversar
@@ -148,50 +108,6 @@ export default function Story() {
           </div>
         </div>
 
-        {/* ── Stats ── */}
-        <div
-          ref={statsRef}
-          className="grid grid-cols-2 md:grid-cols-4 gap-px bg-white/8 mb-20 md:mb-28"
-        >
-          {stats.map(({ value, label }) => (
-            <div key={label} className="bg-black flex flex-col gap-2 py-8 px-6 md:px-8">
-              <span className="text-[clamp(2rem,4vw,3rem)] font-medium tracking-[-0.03em] leading-none text-white">
-                {value}
-              </span>
-              <span className="text-[12px] leading-[1.6] text-white/35 font-light">
-                {label}
-              </span>
-            </div>
-          ))}
-        </div>
-
-        {/* ── Timeline ── */}
-        <div>
-          <span className="text-[11px] tracking-[0.16em] uppercase text-white/28 block mb-10">
-            Marcos
-          </span>
-          <div
-            ref={timelineRef}
-            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/8"
-          >
-            {milestones.map(({ year, label, desc }) => (
-              <div
-                key={year}
-                className="bg-black flex flex-col gap-3 p-6 md:p-8 border-t-2 border-transparent hover:border-white/20 transition-colors duration-300 group cursor-default"
-              >
-                <span className="text-[11px] tracking-[0.12em] text-white/28 font-light tabular-nums">
-                  {year}
-                </span>
-                <h4 className="text-[15px] font-medium tracking-[-0.01em] leading-[1.3] group-hover:text-white/90 transition-colors duration-300">
-                  {label}
-                </h4>
-                <p className="text-[12px] leading-[1.75] text-white/38 font-light">
-                  {desc}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
 
       </div>
     </section>

@@ -142,7 +142,7 @@ export default function ProjectsPage() {
           >
             Pergunte ao assistente AI
           </Link>
-          <a href="mailto:ridigoloabner@gmail.com" className="text-[11px] tracking-[0.1em] uppercase text-white/35 hover:text-white transition-colors duration-300">
+          <a href="https://wa.me/5511948922212" target="_blank" rel="noopener noreferrer" className="text-[11px] tracking-[0.1em] uppercase text-white/35 hover:text-white transition-colors duration-300">
             Falar com o Abner
           </a>
         </div>

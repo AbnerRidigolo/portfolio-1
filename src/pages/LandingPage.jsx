@@ -6,8 +6,6 @@ import Projects from '../components/Projects'
 import Feature from '../components/Feature'
 import Story from '../components/Story'
 import ToolsMarquee from '../components/ToolsMarquee'
-import Clients from '../components/Clients'
-import Testimonials from '../components/Testimonials'
 import Footer from '../components/Footer'
 
 export default function LandingPage() {
@@ -22,8 +20,6 @@ export default function LandingPage() {
         <Feature />
         <Story />
         <ToolsMarquee />
-        <Clients />
-        <Testimonials />
       </main>
       <Footer />
     </>

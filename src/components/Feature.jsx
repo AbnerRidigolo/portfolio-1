@@ -158,7 +158,9 @@ export default function Feature() {
 
           <a
             data-feat
-            href="mailto:ridigoloabner@gmail.com"
+            href="https://wa.me/5511948922212"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2.5 w-fit mt-2 text-[11px] tracking-[0.1em] uppercase border border-white/18 text-white px-5 py-3 hover:bg-white hover:text-black transition-all duration-300 group"
           >
             Fale comigo

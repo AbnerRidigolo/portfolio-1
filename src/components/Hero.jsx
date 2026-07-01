@@ -70,7 +70,9 @@ export default function Hero() {
         <div className="hero-cta flex flex-wrap items-center gap-4 md:gap-6">
           {/* PRIMARY CTA */}
           <a
-            href="mailto:ridigoloabner@gmail.com"
+            href="https://wa.me/5511948922212"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2.5 text-[11px] tracking-[0.1em] uppercase bg-white text-black px-6 py-3.5 font-medium hover:bg-white/85 active:scale-[0.98] transition-all duration-300 group"
           >
             Vamos conversar
