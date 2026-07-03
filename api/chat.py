@@ -13,7 +13,7 @@ from http.server import BaseHTTPRequestHandler
 
 from openai import OpenAI
 
-MODEL = os.environ.get("NVIDIA_MODEL", "meta/llama-3.3-70b-instruct")
+MODEL = os.environ.get("OPENROUTER_MODEL", "openai/gpt-4o-mini")
 MAX_TOKENS = 1000
 BUSY_REPLY = (
     "Estou com bastante demanda agora 😅 e não consegui gerar a resposta. "
@@ -135,16 +135,16 @@ def _build_messages(messages):
 
 
 def generate_reply(messages):
-    api_key = os.environ.get("NVIDIA_API_KEY")
+    api_key = os.environ.get("OPENROUTER_API_KEY")
     if not api_key:
-        return "O servidor não está configurado (falta NVIDIA_API_KEY)."
+        return "O servidor não está configurado (falta OPENROUTER_API_KEY)."
 
     msgs = _build_messages(messages)
     if len(msgs) <= 1:  # apenas o system prompt, sem mensagem do usuário
         return "Pode mandar sua pergunta? 🙂"
 
     client = OpenAI(
-        base_url="https://integrate.api.nvidia.com/v1",
+        base_url="https://openrouter.ai/api/v1",
         api_key=api_key,
     )
 
