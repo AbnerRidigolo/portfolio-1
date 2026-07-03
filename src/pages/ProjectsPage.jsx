@@ -92,7 +92,7 @@ export default function ProjectsPage() {
         <div ref={headerRef} className="mb-12 md:mb-16">
           <span data-reveal className="text-[11px] tracking-[0.16em] uppercase text-white/30 block mb-4">Carteira</span>
           <h1 data-reveal className="text-[clamp(2rem,5vw,4rem)] font-medium tracking-[-0.03em] leading-[1.08] max-w-3xl">
-            Projetos de IA, Dados e Engenharia de Dados.
+            Projetos de IA e Dados.
           </h1>
           <p data-reveal className="text-[14.5px] leading-[1.8] text-white/45 font-light max-w-xl mt-6">
             Uma seleção de soluções end-to-end que entrego como consultoria solo —

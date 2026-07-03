@@ -6,7 +6,6 @@ const navLinks = [
   { label: 'Processo', href: '#process' },
   { label: 'Projetos', href: '#projects' },
   { label: 'Sobre', href: '#story' },
-  { label: 'Depoimentos', href: '#testimonials' },
 ]
 
 const social = [
@@ -24,8 +23,8 @@ export default function Footer() {
 
         {/* Big CTA */}
         <p data-reveal className="text-[clamp(1.8rem,4.5vw,4rem)] font-medium tracking-[-0.025em] leading-[1.15] max-w-3xl mb-8 md:mb-10">
-          Vamos definir juntos o futuro dos seus dados,{' '}
-          <span className="text-white/35">tecnologia e inteligência.</span>
+          Engenharia de Dados e IA aplicada ao seu negócio —{' '}
+          <span className="text-white/35">do pipeline ao modelo em produção.</span>
         </p>
 
         <a
@@ -49,7 +48,7 @@ export default function Footer() {
               Abner Ridigolo
             </span>
             <span className="text-[12px] leading-[1.7] text-white/35 font-light max-w-[200px]">
-              Engenharia de IA & Dados para empresas B2B que querem escalar com clareza.
+              Engenheiro de Dados & IA — pipelines, modelos e soluções que escalam.
             </span>
           </div>
 

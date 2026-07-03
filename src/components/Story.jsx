@@ -69,7 +69,7 @@ export default function Story() {
             Sobre mim
           </span>
           <h2 data-story-reveal className="text-[clamp(2rem,4.5vw,3.8rem)] font-medium tracking-[-0.025em] leading-[1.08] max-w-3xl">
-            A história por trás<br className="hidden sm:block" /> dos dados
+            Engenheiro de Dados e IA<br className="hidden sm:block" /> que entrega resultado
           </h2>
         </div>
 
@@ -84,13 +84,10 @@ export default function Story() {
           {/* Story text */}
           <div className="flex flex-col gap-6 pt-0 md:pt-4" ref={textRef}>
             <p data-story-reveal className="text-[clamp(1rem,1.5vw,1.15rem)] leading-[1.85] text-white/70 font-light">
-              Sou um jovem de 19 que possui experiência em diversas áreas e
-              trabalho integrando-as para obter uma visão abrangente e holística
-              no desenvolvimento de processos, visando a execução das atividades
-              com a máxima excelência. Acredito que a inovação é o pilar
-              essencial para o progresso. Por isso, busco superar expectativas,
-              propondo soluções verdadeiramente disruptivas e eficientes,
-              pensando fora da caixa.
+              Sou Engenheiro de Dados e IA com foco em transformar dados brutos
+              em decisões de negócio. Projeto e implemento pipelines de dados,
+              modelos de machine learning e soluções com IA Generativa para
+              empresas que precisam escalar com confiança e clareza técnica.
             </p>
 
             <a

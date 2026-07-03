@@ -112,7 +112,7 @@ export default function Services() {
             </h2>
           </div>
           <p data-reveal className="text-[13px] text-white/35 max-w-[260px] leading-[1.75] font-light sm:text-right">
-            Engenharia de IA e dados de ponta a ponta para empresas B2B.
+            Engenharia de Dados e IA de ponta a ponta — da ingestão ao modelo em produção.
           </p>
         </div>
 
